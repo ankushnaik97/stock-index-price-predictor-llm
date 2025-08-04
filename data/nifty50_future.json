@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2025-08-05",
+    "predicted_close": 24641.22064623186,
+    "last_actual_close": 24722.75,
+    "days_ahead": 1,
+    "confidence_band": [
+      24394.808439769542,
+      24887.63285269418
+    ]
+  }
+]
